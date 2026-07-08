@@ -1,0 +1,9 @@
+# sistema operacional / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# temporários
+*.tmp
+*.log
